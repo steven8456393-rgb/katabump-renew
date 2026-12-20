@@ -174,7 +174,7 @@ except Exception as e:
 config = {
     "log": {"level": "info", "timestamp": True},
     "dns": {
-        "servers": [{"tag": "dns-remote", "address": "8.8.8.8", "detour": "proxy"}],
+        "servers": [{"tag": "dns-remote", "address": "8.8.8.8"}],
         "final": "dns-remote",
         "strategy": "ipv4_only"
     },
